@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Special Surprise 💖</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            color: white;
+        }
+
+        .page {
+            display: none;
+            padding: 50px;
+        }
+
+        .active {
+            display: block;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: #ff4b6e;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .frame {
+            background: white;
+            color: black;
+            padding: 20px;
+            border-radius: 20px;
+            width: 80%;
+            margin: auto;
+        }
+
+        .gallery img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 15px;
+            border: 5px solid white;
+        }
+    </style>
+</head>
+<body>
+
+<!-- Page 1 -->
+<div id="page1" class="page active">
+    <h1>💖 Open Your Surprise 💖</h1>
+    <button onclick="nextPage(2)">Click Here</button>
+</div>
+
+<!-- Page 2 -->
+<div id="page2" class="page">
+    <div class="frame">
+        <h2>My Love Letter 💌</h2>
+        <p>
+            You are the most special person in my life.  
+            Every moment with you is magical.  
+            I am so lucky to have you. ❤️
+        </p>
+    </div>
+    <button onclick="nextPage(3)">Next</button>
+</div>
+
+<!-- Page 3 -->
+<div id="page3" class="page">
+    <h2>Our Beautiful Memories 📸</h2>
+    <div class="gallery">
+        <img src="https://via.placeholder.com/200">
+        <img src="https://via.placeholder.com/200">
+        <img src="https://via.placeholder.com/200">
+        <img src="https://via.placeholder.com/200">
+    </div>
+</div>
+
+<script>
+    function nextPage(pageNumber) {
+        document.querySelectorAll(".page").forEach(page => {
+            page.classList.remove("active");
+        });
+        document.getElementById("page" + pageNumber).classList.add("active");
+    }
+</script>
+
+</body>
+</html>
